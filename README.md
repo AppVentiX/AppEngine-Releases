@@ -20,7 +20,7 @@ Check the hash in PowerShell. The result must equal the hash in the release note
 Get-FileHash .\AppventiX-AppEngine-<version>.msi -Algorithm SHA256
 ```
 
-Check the signature. The status must be `Valid`, and the signer must be AppVentiX.
+Check the signature. The status must be `Valid`, and the signer must be `CN=AppVentiX B.V., O=AppVentiX B.V., L=Heiloo, S=Noord-Holland, C=NL`.
 
 ```powershell
 Get-AuthenticodeSignature .\AppventiX-AppEngine-<version>.msi | Format-List Status, SignerCertificate
