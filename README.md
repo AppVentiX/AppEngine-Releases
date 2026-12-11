@@ -44,8 +44,11 @@ The product shows a pre-release only when you tick **Also show pre-releases** in
 
 ## Report a problem
 
-- **Bug or question:** open an [issue](../../issues/new/choose). Use the bug form. Give the version, the `AP-` error code and the job ID.
+- **An application does not package or start:** open an [issue](../../issues/new/choose) with the application form. Give the application, its source, the `AP-` error code and the job ID.
+- **Other bug:** open an issue with the bug form. Give the version, the `AP-` error code and the job ID.
+- **Documentation problem:** open an issue with the documentation form.
 - **Feature request:** open an issue with the feature form.
+- **Question, licence or activation:** e-mail support@appventix.com. Do not open a public issue for a licence.
 - **Anything private:** do not put it in a public issue. This covers support bundles, licence files, installers, certificates and logs with names of your systems. Use the private route below.
 - **Security problem:** read [SECURITY.md](SECURITY.md).
 

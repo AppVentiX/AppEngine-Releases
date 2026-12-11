@@ -1,0 +1,22 @@
+name: Documentation problem
+description: A page of the AppEngine documentation is wrong, unclear or missing something.
+labels: ["docs"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The link to the page.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AppEngine version
+      description: The version you use, if it matters.
