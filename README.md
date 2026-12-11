@@ -1,1 +1,55 @@
-# AppEngine-Releases
+# AppEngine releases
+
+AppventiX AppEngine (formerly Automated Packaging) converts installers to MSIX. It runs each conversion in an isolated Hyper-V worker machine on Windows.
+
+This repository holds the releases and the public issue tracker. It holds no source code.
+
+## Download
+
+1. Open [Releases](../../releases).
+2. Download `AppventiX-AppEngine-<version>.msi` from the release that you want.
+3. Check the file before you install it (see below).
+
+The release notes of each release give the SHA-256 hash of the MSI.
+
+## Check the download
+
+Check the hash in PowerShell. The result must equal the hash in the release notes.
+
+```powershell
+Get-FileHash .\AppventiX-AppEngine-<version>.msi -Algorithm SHA256
+```
+
+Check the signature. The status must be `Valid`, and the signer must be AppVentiX.
+
+```powershell
+Get-AuthenticodeSignature .\AppventiX-AppEngine-<version>.msi | Format-List Status, SignerCertificate
+```
+
+Do not install a file that fails one of these checks.
+
+## Pre-releases
+
+A pre-release is a version that AppventiX publishes before its release, so that you can test it. GitHub marks it as a pre-release.
+
+The product shows a pre-release only when you tick **Also show pre-releases** in **Settings > Product updates**. The option is off by default.
+
+## Documentation
+
+- [AppEngine documentation](https://docs.appventix.com/AppEngine/)
+- [Troubleshooting](https://docs.appventix.com/AppEngine/troubleshooting/)
+- [Error codes](https://docs.appventix.com/AppEngine/error-codes/)
+
+<!-- TODO (owner): the AppEngine section is hidden until release. Check that these links work after the section is published. -->
+
+## Report a problem
+
+- **Bug or question:** open an [issue](../../issues/new/choose). Use the bug form. Give the version, the `AP-` error code and the job ID.
+- **Feature request:** open an issue with the feature form.
+- **Anything private:** do not put it in a public issue. This covers support bundles, licence files, installers, certificates and logs with names of your systems. Use the private route below.
+- **Security problem:** read [SECURITY.md](SECURITY.md).
+
+A support bundle is redacted, but it stays private. Send it only through the private route:
+
+- **Small files** (up to 20 MB): e-mail them to support@appventix.com. Put the issue number in the subject.
+- **Large files**, such as installers: e-mail support@appventix.com with the issue number. We send you a private upload link.

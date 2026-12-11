@@ -1,0 +1,46 @@
+# Labels for a later sync. Nothing reads this file yet.
+- name: bug
+  color: d73a4a
+  description: Something does not work as documented
+- name: feature
+  color: a2eeef
+  description: A request for a new feature or a change
+- name: docs
+  color: 0075ca
+  description: The documentation is wrong or missing
+- name: needs-info
+  color: fbca04
+  description: The reporter must give more information
+- name: security
+  color: b60205
+  description: A security topic (report vulnerabilities in private)
+- name: build
+  color: 1d76db
+  description: "Area: conversion and package build"
+- name: scheduler
+  color: 1d76db
+  description: "Area: job queue and scheduling"
+- name: workers
+  color: 1d76db
+  description: "Area: worker machines and images"
+- name: psf
+  color: 1d76db
+  description: "Area: Package Support Framework"
+- name: signing
+  color: 1d76db
+  description: "Area: package and MSI signing"
+- name: host-preparation
+  color: 1d76db
+  description: "Area: host preparation wizard"
+- name: media
+  color: 1d76db
+  description: "Area: Windows installation media"
+- name: licensing
+  color: 1d76db
+  description: "Area: licences and editions"
+- name: cli
+  color: 1d76db
+  description: "Area: command line"
+- name: gui
+  color: 1d76db
+  description: "Area: graphical application"

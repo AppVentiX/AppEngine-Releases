@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://docs.appventix.com/AppEngine/
+    about: Read the guides, the troubleshooting page and the error codes first.
+  - name: Private route for support bundles and files
+    url: https://github.com/AppVentiX/AppEngine-Releases#report-a-problem
+    about: E-mail support@appventix.com with the issue number; for large files we send a private upload link. Send support bundles, licence files, installers and certificates here, never in a public issue.
