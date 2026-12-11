@@ -1,6 +1,6 @@
 # AppEngine releases
 
-AppventiX AppEngine (formerly Automated Packaging) converts installers to MSIX. It runs each conversion in an isolated Hyper-V worker machine on Windows.
+AppventiX AppEngine converts installers to MSIX. It runs each conversion in an isolated Hyper-V worker machine on Windows.
 
 This repository holds the releases and the public issue tracker. It holds no source code.
 
