@@ -27,14 +27,6 @@ Check the hash in PowerShell. The result must equal the hash in the `.sha256` fi
 Get-FileHash .\AppventiX-AppEngine-<version>.msi -Algorithm SHA256
 ```
 
-Check the signature. The status must be `Valid`, and the signer must be `CN=AppVentiX B.V., O=AppVentiX B.V., L=Heiloo, S=Noord-Holland, C=NL`.
-
-```powershell
-Get-AuthenticodeSignature .\AppventiX-AppEngine-<version>.msi | Format-List Status, SignerCertificate
-```
-
-Do not install a file that fails one of these checks.
-
 ## Pre-releases
 
 A pre-release is a version that AppventiX publishes before its release, so that you can test it. GitHub marks it as a pre-release.
