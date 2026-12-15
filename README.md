@@ -6,8 +6,14 @@ This repository holds the releases and the public issue tracker. It holds no sou
 
 ## Download
 
+The newest release is always at this address:
+
+https://github.com/AppVentiX/AppEngine-Releases/releases/latest/download/AppventiX-AppEngine.zip
+
+For another version:
+
 1. Open [Releases](../../releases).
-2. Download `AppventiX-AppEngine-<version>.zip` from the release that you want.
+2. Download `AppventiX-AppEngine.zip` from the release that you want.
 3. Extract the zip. It holds the installer `AppventiX-AppEngine-<version>.msi` and `AppventiX-AppEngine-<version>.msi.sha256`, the SHA-256 hash of the MSI.
 4. Check the MSI before you install it (see below).
 
