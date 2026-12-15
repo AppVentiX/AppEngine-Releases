@@ -7,14 +7,15 @@ This repository holds the releases and the public issue tracker. It holds no sou
 ## Download
 
 1. Open [Releases](../../releases).
-2. Download `AppventiX-AppEngine-<version>.msi` from the release that you want. If your network blocks `.msi` files, download `AppventiX-AppEngine-<version>.zip` and extract the MSI from it.
-3. Check the file before you install it (see below).
+2. Download `AppventiX-AppEngine-<version>.zip` from the release that you want.
+3. Extract the zip. It holds the installer `AppventiX-AppEngine-<version>.msi` and `AppventiX-AppEngine-<version>.msi.sha256`, the SHA-256 hash of the MSI.
+4. Check the MSI before you install it (see below).
 
-The release notes of each release give the SHA-256 hash of the MSI.
+The release notes of each release also give the SHA-256 hash of the MSI.
 
 ## Check the download
 
-Check the hash in PowerShell. The result must equal the hash in the release notes.
+Check the hash in PowerShell. The result must equal the hash in the `.sha256` file and in the release notes. Case is not a difference.
 
 ```powershell
 Get-FileHash .\AppventiX-AppEngine-<version>.msi -Algorithm SHA256
