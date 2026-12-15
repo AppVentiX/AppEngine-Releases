@@ -40,8 +40,6 @@ The product shows a pre-release only when you tick **Also show pre-releases** in
 - [Troubleshooting](https://docs.appventix.com/AppEngine/troubleshooting/)
 - [Error codes](https://docs.appventix.com/AppEngine/error-codes/)
 
-<!-- TODO (owner): the AppEngine section is hidden until release. Check that these links work after the section is published. -->
-
 ## Report a problem
 
 Before you open an issue:
