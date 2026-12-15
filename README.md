@@ -7,7 +7,7 @@ This repository holds the releases and the public issue tracker. It holds no sou
 ## Download
 
 1. Open [Releases](../../releases).
-2. Download `AppventiX-AppEngine-<version>.msi` from the release that you want.
+2. Download `AppventiX-AppEngine-<version>.msi` from the release that you want. If your network blocks `.msi` files, download `AppventiX-AppEngine-<version>.zip` and extract the MSI from it.
 3. Check the file before you install it (see below).
 
 The release notes of each release give the SHA-256 hash of the MSI.
