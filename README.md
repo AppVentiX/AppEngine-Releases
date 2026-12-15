@@ -1,6 +1,6 @@
 # AppEngine releases
 
-AppventiX AppEngine converts installers to MSIX. It runs each conversion in an isolated Hyper-V worker machine on Windows.
+AppventiX AppEngine turns an installer (MSI or EXE) into a tested package: a signed MSIX package, an MSIX App Attach image, or an AppventiX AppGo package. It runs each conversion in an isolated Hyper-V worker machine on Windows.
 
 This repository holds the releases and the public issue tracker. It holds no source code.
 
@@ -43,6 +43,12 @@ The product shows a pre-release only when you tick **Also show pre-releases** in
 <!-- TODO (owner): the AppEngine section is hidden until release. Check that these links work after the section is published. -->
 
 ## Report a problem
+
+Before you open an issue:
+
+1. Read [Troubleshooting](https://docs.appventix.com/AppEngine/troubleshooting/), and look up the `AP-` code in [Error codes](https://docs.appventix.com/AppEngine/error-codes/).
+2. Ask an AI assistant that is connected to AppEngine why the job failed. See [Why did a job fail?](https://docs.appventix.com/AppEngine/mcp-prompts/#why-did-a-job-fail) and [AI agents (MCP)](https://docs.appventix.com/AppEngine/mcp/).
+3. Still a problem? Select the failed job on the **Jobs** screen and click **Report a problem**. AppEngine drafts the issue for you. See [Report a problem](https://docs.appventix.com/AppEngine/troubleshooting/#report-a-problem).
 
 - **An application does not package or start:** open an [issue](../../issues/new/choose) with the application form. Give the application, its source, the `AP-` error code and the job ID.
 - **Other bug:** open an issue with the bug form. Give the version, the `AP-` error code and the job ID.
